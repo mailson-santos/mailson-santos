@@ -25,5 +25,5 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** com foco em de
 
 ### 📫 Contato | Contact
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** https://www.linkedin.com/in/mailson-santos-5288bb1a2/
 - **E-mail:** mailson_92@hotmail.com
